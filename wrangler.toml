@@ -1,0 +1,21 @@
+name = "zirex-escrow"
+main = "src/index.ts"
+compatibility_date = "2026-12-11"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "zirex-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+APP_NAME = "ZIREX"
+CURRENCY = "IDR"
+# Set ALLOWED_ORIGIN to the exact production origin, e.g. https://zirex.example.com
+# Set SESSION_SECRET with: npx wrangler secret put SESSION_SECRET

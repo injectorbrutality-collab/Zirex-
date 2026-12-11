@@ -1,0 +1,23 @@
+{
+  "name": "zirex-escrow-platform",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:local": "wrangler d1 migrations apply zirex-db --local",
+    "db:remote": "wrangler d1 migrations apply zirex-db --remote",
+    "db:status": "wrangler d1 migrations list zirex-db --remote",
+    "typecheck": "tsc --noEmit",
+    "check:frontend": "node --check public/app.js"
+  },
+  "dependencies": {
+    "hono": "^4.6.12"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241205.0",
+    "typescript": "^5.7.2",
+    "wrangler": "^3.99.0"
+  }
+}
