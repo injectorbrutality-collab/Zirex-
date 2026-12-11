@@ -11,7 +11,7 @@ run_worker_first = true
 [[d1_databases]]
 binding = "DB"
 database_name = "zirex-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "2c02dbee-7fac-4d37-8be1-b4e769638664"
 migrations_dir = "migrations"
 
 [vars]
